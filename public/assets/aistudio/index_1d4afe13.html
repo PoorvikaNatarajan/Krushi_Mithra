@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Krushi Rakshak | SIH26131</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--green:#176b45;--green2:#258657;--lime:#d9f27b;--ink:#17251d;--muted:#718078;--cream:#f5f7f1;--line:#e6ebe3;--white:#fff;--shadow:0 15px 40px #193b2410}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif}button,input,select{font:inherit}button{cursor:pointer}.hidden{display:none!important}
+.login-screen{min-height:100vh;display:grid;grid-template-columns:1.05fr .95fr;background:#f6f8f2}.login-visual{position:relative;min-height:100vh;background:linear-gradient(180deg,#0d382a20,#0d382ab8),url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1500&q=85') center/cover;color:white;padding:45px;display:flex;flex-direction:column;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px;font:800 22px Manrope}.brand-mark{width:43px;height:43px;border-radius:14px;background:var(--lime);color:#17462f;display:grid;place-items:center;font-size:24px}.visual-copy{max-width:560px}.eyebrow{letter-spacing:2px;text-transform:uppercase;font-size:11px;font-weight:700;color:var(--lime)}.visual-copy h1{font:800 clamp(38px,5vw,65px)/1.06 Manrope;margin:15px 0}.visual-copy p{font-size:16px;line-height:1.7;color:#e6f1e8;max-width:450px}.visual-foot{font-size:12px;color:#e3eee4}.login-panel{display:flex;align-items:center;justify-content:center;padding:35px}.login-card{width:min(420px,100%)}.login-card h2{font:800 32px Manrope;margin:0 0 8px}.sub{color:var(--muted);margin:0 0 25px;line-height:1.6}.field{display:block;margin:16px 0}.field span{display:block;font-size:13px;font-weight:700;margin-bottom:8px}.field input,.field select{width:100%;border:1px solid var(--line);background:white;border-radius:12px;padding:14px;outline:none}.field input:focus{border-color:var(--green2);box-shadow:0 0 0 3px #25865718}.primary{border:0;background:var(--green);color:white;padding:13px 19px;border-radius:12px;font-weight:700;transition:.2s}.primary:hover{background:#0e5737;transform:translateY(-1px)}.wide{width:100%}.link-btn{border:0;background:none;color:var(--green);font-weight:700;padding:8px 0}.login-note{font-size:11px;color:#89958d;text-align:center;margin-top:17px}
+.app{min-height:100vh}.sidebar{position:fixed;inset:0 auto 0 0;width:248px;background:#123f2d;color:white;padding:25px 17px;display:flex;flex-direction:column;z-index:5}.sidebar .brand{font-size:18px;padding:0 8px 30px}.sidebar .brand-mark{width:38px;height:38px}.nav-label{font-size:10px;color:#9bb8a5;letter-spacing:1.7px;padding:10px 12px}.nav-btn{display:flex;align-items:center;gap:12px;border:0;background:transparent;color:#d4e4d9;width:100%;padding:12px 13px;border-radius:11px;text-align:left;margin:3px 0;font-weight:600;font-size:13px}.nav-btn .ico{font-size:17px;width:22px}.nav-btn.active,.nav-btn:hover{background:#ffffff1c;color:var(--lime)}.side-bottom{margin-top:auto;background:#ffffff12;border:1px solid #ffffff16;padding:14px;border-radius:14px;font-size:11px;line-height:1.6;color:#d4e4d9}.side-bottom b{display:block;color:white;font-size:12px;margin-bottom:4px}
+.main{margin-left:248px;padding:26px 34px 48px;max-width:1600px}.topbar{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:25px}.greeting small{color:var(--muted);font-weight:700;font-size:10px;letter-spacing:1px}.greeting h2{font:800 25px Manrope;margin:5px 0}.top-actions{display:flex;align-items:center;gap:10px}.icon-btn{border:1px solid var(--line);background:white;border-radius:11px;width:40px;height:40px;font-size:17px}.profile{display:flex;align-items:center;gap:9px;font-size:12px;font-weight:700}.avatar{width:38px;height:38px;border-radius:50%;background:#e2efcf;display:grid;place-items:center;color:var(--green);font-weight:800}.small-btn{padding:10px 13px;font-size:11px}
+.hero{background:linear-gradient(105deg,#174d35,#287a4d);color:white;border-radius:21px;padding:27px 30px;display:flex;justify-content:space-between;align-items:center;gap:20px;overflow:hidden;box-shadow:var(--shadow)}.hero h2{font:800 24px Manrope;margin:7px 0}.hero p{color:#d6e9dc;margin:0;max-width:560px;line-height:1.6;font-size:13px}.hero .primary{background:var(--lime);color:#183e2b;white-space:nowrap}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:19px 0 24px}.stat{background:white;border:1px solid var(--line);border-radius:16px;padding:17px;box-shadow:var(--shadow)}.stat-top{display:flex;justify-content:space-between;color:var(--muted);font-size:11px}.stat-icon{width:33px;height:33px;border-radius:10px;background:#edf5e8;display:grid;place-items:center;font-size:16px}.stat strong{display:block;font:800 26px Manrope;margin:11px 0 3px}.stat small{color:var(--muted);font-size:10px}.section-head{display:flex;align-items:end;justify-content:space-between;margin:22px 0 13px}.section-head h3{font:800 18px Manrope;margin:0}.section-head p{font-size:11px;color:var(--muted);margin:5px 0 0}.content-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:16px}.panel{background:white;border:1px solid var(--line);border-radius:17px;padding:19px;box-shadow:var(--shadow)}.upload-zone{border:1.5px dashed #b9cdbd;border-radius:14px;padding:22px;text-align:center;background:#f9fbf7}.upload-symbol{width:50px;height:50px;border-radius:15px;background:#e8f3e8;display:grid;place-items:center;margin:0 auto 11px;font-size:23px}.upload-zone h4{margin:0 0 7px;font:700 14px Manrope}.upload-zone p{font-size:11px;color:var(--muted);margin:0 0 13px}.upload-zone input{display:none}.upload-actions{display:flex;justify-content:center;gap:9px;flex-wrap:wrap}.secondary{background:white;border:1px solid var(--line);padding:11px 15px;border-radius:10px;font-size:11px;font-weight:700;color:var(--green)}.preview{max-width:100%;max-height:210px;object-fit:contain;border-radius:11px;margin:13px auto 0;display:block}.result{margin-top:14px;background:#f2f8ee;border-radius:12px;padding:14px;display:none;text-align:left}.result h4{margin:0 0 8px;font:700 14px Manrope}.result p{font-size:11px;line-height:1.6;color:#526259;margin:5px 0}.tag{display:inline-block;padding:5px 9px;border-radius:30px;font-size:10px;font-weight:800;background:#fff0db;color:#9b641b}.tag.green{background:#e2f4e5;color:#267443}.weather{background:linear-gradient(145deg,#e8f3e8,#f8fbf5);border-radius:14px;padding:16px;margin-bottom:12px}.weather strong{font:800 26px Manrope}.weather p{font-size:11px;color:var(--muted);margin:5px 0}.risk-row{display:flex;gap:11px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}.risk-row:last-child{border:0}.risk-icon{width:36px;height:36px;border-radius:11px;background:#fff2e8;display:grid;place-items:center}.risk-row b{font-size:11px;display:block}.risk-row small{font-size:10px;color:var(--muted)}.pest-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.pest-card{overflow:hidden;background:white;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}.pest-card img{width:100%;height:130px;object-fit:cover;display:block}.pest-info{padding:13px}.pest-info h4{font:700 13px Manrope;margin:0 0 6px}.pest-info p{font-size:10px;color:var(--muted);line-height:1.55;margin:0 0 10px}.page{display:none}.page.active{display:block}.settings-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.setting-row{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:13px 0;border-bottom:1px solid var(--line)}.setting-row:last-child{border:0}.setting-row b{font-size:12px}.setting-row small{display:block;color:var(--muted);font-size:10px;margin-top:4px}.setting-row select{padding:9px;border:1px solid var(--line);border-radius:9px;background:white}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:12px}th,td{text-align:left;padding:13px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.5px}.form-control{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;margin:7px 0 14px}.toast{position:fixed;right:22px;bottom:22px;background:#173f2e;color:white;padding:12px 17px;border-radius:11px;box-shadow:var(--shadow);font-size:12px;z-index:20;display:none}
+@media(max-width:1000px){.sidebar{width:210px}.main{margin-left:210px;padding:22px}.stats{grid-template-columns:repeat(2,1fr)}.content-grid{grid-template-columns:1fr}.pest-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.login-screen{grid-template-columns:1fr}.login-visual{min-height:280px;padding:24px}.visual-copy h1{font-size:37px}.visual-foot{display:none}.login-panel{padding:28px 20px}.sidebar{position:static;width:auto;height:auto;padding:12px;display:block}.sidebar .brand{padding:0 8px 10px}.nav-label,.side-bottom{display:none}.nav-list{display:flex;overflow-x:auto;gap:4px}.nav-btn{width:auto;white-space:nowrap;padding:10px}.main{margin:0;padding:18px 13px 35px}.topbar{align-items:flex-start}.greeting h2{font-size:20px}.profile span{display:none}.hero{padding:20px;align-items:flex-start;flex-direction:column}.hero h2{font-size:20px}.stats{gap:9px}.stat{padding:12px}.stat strong{font-size:22px}.pest-grid,.settings-grid{grid-template-columns:1fr}.section-head{align-items:flex-start}}
+</style>
+</head>
+<body>
+<!-- LOGIN / REGISTER -->
+<section id="loginScreen" class="login-screen">
+ <div class="login-visual">
+  <div class="brand"><div class="brand-mark">✿</div> KRUSHI MITHRA</div>
+  <div class="visual-copy"><div class="eyebrow">SMART FARMING • HEALTHIER HARVESTS</div><h1>Protect your crops.<br>Grow your future.</h1><p>Early detection and management support for crop diseases and pest infestations.</p></div>
+  <div class="visual-foot">Smart India Hackathon · SIH26131 · Team Tech Avengers!!</div>
+ </div>
+ <div class="login-panel">
+  <form class="login-card" id="loginForm">
+   <div class="eyebrow" style="color:var(--green)">WELCOME TO YOUR FARM ASSISTANT</div>
+   <h2 id="authTitle">Sign in</h2><p class="sub" id="authSub">Access your crop health dashboard and get started.</p>
+   <div id="nameField" class="field hidden"><span>Full name</span><input id="farmerName" type="text" placeholder="Enter your name"></div>
+   <label class="field"><span>Email address</span><input id="email" type="email" placeholder="farmer@example.com" required></label>
+   <label class="field"><span>Password</span><input id="password" type="password" placeholder="Enter your password" required minlength="4"></label>
+   <button class="primary wide" type="submit" id="authSubmit">Login to dashboard →</button>
+   <p style="text-align:center;font-size:12px;color:var(--muted);margin:16px 0 0"><span id="switchText">New farmer?</span> <button class="link-btn" type="button" id="switchAuth">Create account</button></p>
+   <p class="login-note">Prototype access · Demo login, no backend authentication</p>
+  </form>
+ </div>
+</section>
+<!-- MAIN APP -->
+<div id="app" class="app hidden">
+ <aside class="sidebar">
+  <div class="brand"><div class="brand-mark">✿</div> KRUSHI MITHRA</div>
+  <div class="nav-label">MAIN MENU</div>
+  <div class="nav-list">
+   <button class="nav-btn active" data-page="dashboard"><span class="ico">▦</span> Dashboard</button>
+   <button class="nav-btn" data-page="detect"><span class="ico">⌕</span> Disease Detection</button>
+   <button class="nav-btn" data-page="pests"><span class="ico">🐛</span> Pest Detection</button>
+   <button class="nav-btn" data-page="treatment"><span class="ico">✚</span> Treatment Advice</button>
+   <button class="nav-btn" data-page="weather"><span class="ico">☀</span> Weather Monitoring</button>
+   <button class="nav-btn" data-page="reports"><span class="ico">▤</span> Reports</button>
+   <button class="nav-btn" data-page="settings"><span class="ico">⚙</span> Settings</button>
+  </div>
+  <div class="side-bottom"><b>🌱 Farm care tip</b>Inspect leaves and stems regularly. Early observation can help reduce crop damage.</div>
+ </aside>
+ <main class="main">
+  <header class="topbar"><div class="greeting"><small>WELCOME BACK, FARMER</small><h2 id="pageTitle">Your farm overview</h2></div><div class="top-actions"><button class="icon-btn" onclick="showPage('settings')" title="Settings">⚙</button><div class="profile"><div class="avatar" id="avatarLetter">F</div><span id="profileName">Farmer</span></div><button class="secondary small-btn" onclick="logout()">Logout</button></div></header>
+  <!-- DASHBOARD -->
+  <section id="dashboard" class="page active">
+   <div class="hero"><div><div class="eyebrow">YOUR DIGITAL FARM COMPANION</div><h2>A healthier crop starts with early detection.</h2><p>Upload a clear leaf photo, review possible symptoms and explore practical prevention guidance.</p></div><button class="primary" onclick="showPage('detect')">＋ Start crop scan</button></div>
+   <div class="stats">
+    <div class="stat"><div class="stat-top"><span>Scans this month</span><span class="stat-icon">⌕</span></div><strong id="scanCount">08</strong><small>Demo sample data</small></div>
+    <div class="stat"><div class="stat-top"><span>Healthy crop checks</span><span class="stat-icon">🌿</span></div><strong>06</strong><small>Demo sample data</small></div>
+    <div class="stat"><div class="stat-top"><span>Active alerts</span><span class="stat-icon">⚠️</span></div><strong>02</strong><small>Example notifications</small></div>
+    <div class="stat"><div class="stat-top"><span>Saved guides</span><span class="stat-icon">♧</span></div><strong>04</strong><small>Crop care resources</small></div>
+   </div>
+   <div class="section-head"><div><h3>Quick actions</h3><p>Choose what you want to do today</p></div></div>
+   <div class="content-grid">
+    <div class="panel"><div class="section-head" style="margin-top:0"><div><h3>Detect a crop problem</h3><p>Upload a leaf or plant image to begin</p></div></div><div class="upload-zone"><div class="upload-symbol">📷</div><h4>Upload crop image</h4><p>JPG or PNG · Use a clear, well-lit photo</p><button class="primary" onclick="showPage('detect')">Choose image</button></div></div>
+    <div class="panel"><h3 style="font:800 15px Manrope;margin:0 0 13px">Farm watch</h3><div class="weather"><div style="display:flex;justify-content:space-between"><div><small>WEATHER · DEMO</small><p>Sample conditions</p></div><span style="font-size:27px">🌤️</span></div><strong>28°C</strong><p>Connect a weather API for live data</p></div><div class="risk-row"><div class="risk-icon">🍃</div><div><b>Leaf spot observation</b><small>Check lower leaves for dark spots</small></div></div><div class="risk-row"><div class="risk-icon">🐛</div><div><b>Pest scouting reminder</b><small>Inspect stems and leaf undersides</small></div></div></div>
+   </div>
+   <div class="section-head"><div><h3>Common crop threats</h3><p>Learn symptoms and first steps</p></div></div>
+   <div class="pest-grid">
+    <article class="pest-card"><img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=700&q=80" alt="Green leaves"><div class="pest-info"><h4>Leaf spot</h4><p>Brown or dark spots, sometimes with yellow edges.</p><button class="link-btn" onclick="showPage('pests')">View guide →</button></div></article>
+    <article class="pest-card"><img src="https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?auto=format&fit=crop&w=700&q=80" alt="Plant"><div class="pest-info"><h4>Aphids</h4><p>Small insects cluster on tender shoots.</p><button class="link-btn" onclick="showPage('pests')">View guide →</button></div></article>
+    <article class="pest-card"><img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=700&q=80" alt="Crop"><div class="pest-info"><h4>Powdery mildew</h4><p>White powder-like patches on leaves.</p><button class="link-btn" onclick="showPage('pests')">View guide →</button></div></article>
+   </div>
+  </section>
+  <!-- DISEASE DETECTION -->
+  <section id="detect" class="page">
+   <div class="section-head"><div><h3>🔬 Crop Disease Detection</h3><p>Upload a photo to preview it and view sample guidance</p></div></div>
+   <div class="panel"><div class="upload-zone"><div class="upload-symbol">🌱</div><h4>Select your crop / leaf image</h4><p>For best results, photograph one affected leaf in natural light.</p><div class="upload-actions"><label class="primary" for="cropImage" style="cursor:pointer">📁 Choose image</label><input id="cropImage" type="file" accept="image/*"><button class="secondary" onclick="demoDisease()">Show demo result</button></div><img id="preview" class="preview hidden" alt="Uploaded crop preview"><div id="diseaseResult" class="result"><h4>Sample result: Possible leaf spot</h4><span class="tag">Requires expert confirmation</span><p><b>Possible symptoms:</b> Brown or dark spots may be associated with leaf spot diseases. Other problems can look similar.</p><p><b>Suggested next steps:</b> Inspect other leaves, avoid overhead watering where possible, improve airflow and consult a local agriculture officer for confirmation.</p><p><b>Prototype note:</b> This is a sample result. The uploaded image is previewed only; an AI model is not connected yet.</p></div></div></div>
+   <div class="section-head"><div><h3>How to take a good photo</h3><p>Photo tips for a future AI model</p></div></div><div class="stats"><div class="stat"><strong>01</strong><small>Capture the affected leaf</small></div><div class="stat"><strong>02</strong><small>Use natural daylight</small></div><div class="stat"><strong>03</strong><small>Keep the camera in focus</small></div><div class="stat"><strong>04</strong><small>Include crop name if known</small></div></div>
+  </section>
+  <!-- PEST DETECTION -->
+  <section id="pests" class="page">
+   <div class="section-head"><div><h3>🐛 Pest Detection & Identification</h3><p>Common pest examples, visible signs and scouting guidance</p></div></div>
+   <div class="pest-grid">
+    <article class="pest-card"><img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=700&q=80" alt="Plant leaves"><div class="pest-info"><h4>Aphids</h4><p><b>Signs:</b> Tiny insects, curled leaves and sticky residue.<br><b>First steps:</b> Inspect new growth and encourage beneficial insects. Ask local experts about suitable controls.</p><span class="tag green">Pest</span></div></article>
+    <article class="pest-card"><img src="https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?auto=format&fit=crop&w=700&q=80" alt="Leaf"><div class="pest-info"><h4>Whiteflies</h4><p><b>Signs:</b> Small white insects fly up when leaves are disturbed.<br><b>First steps:</b> Check leaf undersides and monitor plants regularly.</p><span class="tag green">Pest</span></div></article>
+    <article class="pest-card"><img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=700&q=80" alt="Farm crop"><div class="pest-info"><h4>Fall armyworm</h4><p><b>Signs:</b> Ragged leaf damage and feeding marks, especially in maize whorls.<br><b>First steps:</b> Scout plants and seek local extension guidance quickly.</p><span class="tag green">Pest</span></div></article>
+    <article class="pest-card"><img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=700&q=80" alt="Field"><div class="pest-info"><h4>Stem borer</h4><p><b>Signs:</b> Dead central shoots, holes or frass around stems.<br><b>First steps:</b> Check affected stems and ask an agriculture officer for crop-specific advice.</p><span class="tag green">Pest</span></div></article>
+    <article class="pest-card"><img src="https://images.unsplash.com/photo-1592982537447-6f2a6a0a4f0c?auto=format&fit=crop&w=700&q=80" alt="Crop leaves"><div class="pest-info"><h4>Leaf spot</h4><p><b>Signs:</b> Brown, black or tan spots on foliage.<br><b>First steps:</b> Remove affected debris where appropriate and avoid splashing water.</p><span class="tag">Disease</span></div></article>
+    <article class="pest-card"><img src="https://images.unsplash.com/photo-1499529112087-3cb3b73c0?auto=format&fit=crop&w=700&q=80" alt="Agriculture field" onerror="this.src='https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=700&q=80'"><div class="pest-info"><h4>Powdery mildew</h4><p><b>Signs:</b> White powder-like patches on leaf surfaces.<br><b>First steps:</b> Improve airflow and avoid excess leaf wetness.</p><span class="tag">Disease</span></div></article>
+   </div>
+  </section>
+  <!-- TREATMENT -->
+  <section id="treatment" class="page">
+   <div class="section-head"><div><h3>💊 Treatment Recommendation</h3><p>General integrated pest management (IPM) guidance</p></div></div>
+   <div class="content-grid">
+    <div class="panel"><h3 style="font:800 16px Manrope;margin-top:0">Recommended first actions</h3><div class="risk-row"><div class="risk-icon">🔎</div><div><b>Confirm the problem</b><small>Compare symptoms and seek expert diagnosis before treatment.</small></div></div><div class="risk-row"><div class="risk-icon">✂️</div><div><b>Remove affected material safely</b><small>Where appropriate, remove badly affected leaves and dispose of them responsibly.</small></div></div><div class="risk-row"><div class="risk-icon">🌿</div><div><b>Improve crop conditions</b><small>Maintain suitable spacing, drainage and field hygiene.</small></div></div><div class="risk-row"><div class="risk-icon">👨‍🌾</div><div><b>Consult an agriculture expert</b><small>Choose crop- and region-specific control methods with local guidance.</small></div></div></div>
+    <div class="panel"><h3 style="font:800 16px Manrope;margin-top:0">Safety reminder</h3><p style="font-size:12px;line-height:1.7;color:var(--muted)">Do not apply pesticides based only on an unconfirmed image result. Always follow locally approved product labels, crop-specific recommendations and protective equipment instructions.</p><span class="tag green">Farmer safety first</span></div>
+   </div>
+  </section>
+  <!-- WEATHER -->
+  <section id="weather" class="page">
+   <div class="section-head"><div><h3>🌦️ Weather Monitoring</h3><p>Demo weather cards — connect a weather API for live local forecasts</p></div></div>
+   <div class="stats"><div class="stat"><div class="stat-top">Temperature <span>🌡️</span></div><strong>28°C</strong><small>Sample value</small></div><div class="stat"><div class="stat-top">Humidity <span>💧</span></div><strong>70%</strong><small>Sample value</small></div><div class="stat"><div class="stat-top">Rain chance <span>🌧️</span></div><strong>30%</strong><small>Sample value</small></div><div class="stat"><div class="stat-top">Wind <span>🍃</span></div><strong>12 km/h</strong><small>Sample value</small></div></div>
+   <div class="panel"><h3 style="font:800 16px Manrope;margin-top:0">Weather & crop health tips</h3><p style="font-size:12px;line-height:1.7;color:var(--muted)">High humidity and prolonged leaf wetness can favour some fungal diseases. Check field conditions and local forecasts before irrigation or crop protection activities. These are general tips, not a live weather alert.</p></div>
+  </section>
+  <!-- REPORTS -->
+  <section id="reports" class="page">
+   <div class="section-head"><div><h3>📊 Crop Health Reports</h3><p>Example dashboard report data for prototype demonstration</p></div><button class="primary small-btn" onclick="window.print()">Print report</button></div>
+   <div class="stats"><div class="stat"><strong id="reportScans">08</strong><small>Total scans (demo)</small></div><div class="stat"><strong>06</strong><small>Healthy checks (demo)</small></div><div class="stat"><strong>02</strong><small>Alerts (demo)</small></div><div class="stat"><strong>75%</strong><small>Healthy check ratio (demo)</small></div></div>
+   <div class="panel"><h3 style="font:800 15px Manrope;margin-top:0">Recent activity</h3><div class="table-wrap"><table><thead><tr><th>Date</th><th>Activity</th><th>Result</th><th>Status</th></tr></thead><tbody><tr><td>Today</td><td>Leaf image scan</td><td>Sample leaf spot</td><td><span class="tag">Review</span></td></tr><tr><td>Yesterday</td><td>Crop health check</td><td>No visible symptoms</td><td><span class="tag green">Healthy</span></td></tr><tr><td>Earlier</td><td>Pest scouting</td><td>Field inspection reminder</td><td><span class="tag">Pending</span></td></tr></tbody></table></div></div>
+  </section>
+  <!-- SETTINGS -->
+  <section id="settings" class="page">
+   <div class="section-head"><div><h3>⚙️ Settings</h3><p>Personalise your Krushi MITHRA experience</p></div></div>
+   <div class="settings-grid">
+    <div class="panel"><h3 style="font:800 16px Manrope;margin-top:0">App preferences</h3>
+     <div class="setting-row"><div><b>Language / மொழி / भाषा</b><small>Choose your preferred language</small></div><select id="languageSelect"><option value="en">English</option><option value="ta">தமிழ் (Tamil)</option><option value="hi">हिन्दी (Hindi)</option></select></div>
+     <div class="setting-row"><div><b>Notifications</b><small>Crop reminders and risk alerts</small></div><input type="checkbox" checked></div>
+     <div class="setting-row"><div><b>Location services</b><small>For local weather and regional advice</small></div><input type="checkbox"></div>
+    </div>
+    <div class="panel"><h3 style="font:800 16px Manrope;margin-top:0">SIH project information</h3><div class="setting-row"><div><b>Problem Statement ID</b><small>SIH26131</small></div></div><div class="setting-row"><div><b>Project title</b><small>Early detection and management of crop diseases and pest infestations</small></div></div><div class="setting-row"><div><b>Team name</b><small>Tech Avengers!!</small></div></div><div class="setting-row"><div><b>Theme</b><small>Agriculture, FoodTech & Rural Development</small></div></div></div>
+   </div>
+  </section>
+ </main>
+</div>
+<div id="toast" class="toast"></div>
+<script>
+let isRegister=false;
+const pageNames={dashboard:"Your farm overview",detect:"Disease Detection",pests:"Pest Detection",treatment:"Treatment Recommendation",weather:"Weather Monitoring",reports:"Crop Health Reports",settings:"Settings"};
+function toast(message){const el=document.getElementById('toast');el.textContent=message;el.style.display='block';clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>el.style.display='none',2600)}
+document.getElementById('switchAuth').addEventListener('click',()=>{
+ isRegister=!isRegister;
+ document.getElementById('authTitle').textContent=isRegister?'Create farmer account':'Sign in';
+ document.getElementById('authSub').textContent=isRegister?'Register to explore your crop health dashboard.':'Access your crop health dashboard and get started.';
+ document.getElementById('nameField').classList.toggle('hidden',!isRegister);
+ document.getElementById('farmerName').required=isRegister;
+ document.getElementById('authSubmit').textContent=isRegister?'Create account →':'Login to dashboard →';
+ document.getElementById('switchText').textContent=isRegister?'Already registered?':'New farmer?';
+ document.getElementById('switchAuth').textContent=isRegister?'Sign in':'Create account';
+});
+document.getElementById('loginForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const name=isRegister?(document.getElementById('farmerName').value.trim()||'Farmer'):'Farmer';
+ document.getElementById('profileName').textContent=name;
+ document.getElementById('avatarLetter').textContent=name.charAt(0).toUpperCase();
+ document.getElementById('loginScreen').classList.add('hidden');
+ document.getElementById('app').classList.remove('hidden');
+ showPage('dashboard');
+ toast(isRegister?'Account created for this demo':'Welcome to Krushi MITHRA!');
+});
+function logout(){document.getElementById('app').classList.add('hidden');document.getElementById('loginScreen').classList.remove('hidden');document.getElementById('loginForm').reset();showPage('dashboard')}
+function showPage(pageId){
+ document.querySelectorAll('.page').forEach(page=>page.classList.remove('active'));
+ const selected=document.getElementById(pageId);
+ if(!selected){toast('Page not found');return}
+ selected.classList.add('active');
+ document.querySelectorAll('.nav-btn').forEach(btn=>btn.classList.toggle('active',btn.dataset.page===pageId));
+ document.getElementById('pageTitle').textContent=pageNames[pageId]||'Krushi MITHRA';
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+document.querySelectorAll('.nav-btn').forEach(btn=>btn.addEventListener('click',()=>showPage(btn.dataset.page)));
+document.getElementById('cropImage').addEventListener('change',e=>{
+ const file=e.target.files[0];if(!file)return;
+ if(!file.type.startsWith('image/')){toast('Please select an image file');return}
+ const image=document.getElementById('preview');image.src=URL.createObjectURL(file);image.classList.remove('hidden');
+ document.getElementById('diseaseResult').style.display='none';toast('Image preview loaded');
+});
+function demoDisease(){
+ if(!document.getElementById('cropImage').files.length){toast('First choose a crop image, or continue with the sample result');}
+ document.getElementById('diseaseResult').style.display='block';
+ document.getElementById('scanCount').textContent='09';
+ document.getElementById('reportScans').textContent='09';
+ toast('Sample result shown — AI model is not connected');
+}
+const translations={
+ en:{dashboard:'Dashboard',detect:'Disease Detection',pests:'Pest Detection',treatment:'Treatment Advice',weather:'Weather Monitoring',reports:'Reports',settings:'Settings'},
+ ta:{dashboard:'முகப்பு',detect:'பயிர் நோய் கண்டறிதல்',pests:'பூச்சி கண்டறிதல்',treatment:'சிகிச்சை பரிந்துரை',weather:'வானிலை கண்காணிப்பு',reports:'அறிக்கைகள்',settings:'அமைப்புகள்'},
+ hi:{dashboard:'डैशबोर्ड',detect:'रोग पहचान',pests:'कीट पहचान',treatment:'उपचार सुझाव',weather:'मौसम निगरानी',reports:'रिपोर्ट',settings:'सेटिंग्स'}
+};
+document.getElementById('languageSelect').addEventListener('change',e=>{
+ const words=translations[e.target.value];
+ document.querySelectorAll('.nav-btn').forEach(btn=>{
+  const key=btn.dataset.page;const icon=btn.querySelector('.ico');
+  btn.innerHTML='';if(icon)btn.appendChild(icon);
+  btn.append(' '+words[key]);
+ });
+ toast('Menu language updated');
+});
+</script>
+</body>
+</html>

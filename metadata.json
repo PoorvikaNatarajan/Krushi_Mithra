@@ -1,0 +1,6 @@
+{
+  "name": "Krushi Mithra | SIH26131",
+  "description": "Early detection and management support for crop diseases and pest infestations with AI-powered plant leaf diagnosis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
